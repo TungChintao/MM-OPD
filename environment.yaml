@@ -1,0 +1,12 @@
+# Install the Python packages from the repository root as described in INSTALL.md.
+name: mm-opd
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - cuda-version=12.8
+  - cuda-nvcc
+  - cuda-cudart-dev
+  - cuda-cccl
