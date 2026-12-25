@@ -30,22 +30,6 @@ remaining signal to refine the image-and-question prediction.
 See the [teacher inputs](mm_opd/prompting/teacher_view.py) and
 [distillation loss](mm_opd/losses/mmopd.py).
 
-## 📊 Results
-
-Selected scores from [Table 1 of the paper](https://arxiv.org/html/2609.32690v1#S4.T1).
-Each pair compares the original Qwen3.5 model with its MM-OPD checkpoint.
-
-| Benchmark | Qwen3.5-4B | MM-OPD-4B | Qwen3.5-9B | MM-OPD-9B |
-| :--- | ---: | ---: | ---: | ---: |
-| MMStar | 72.9 | **74.6** | 74.9 | **75.9** |
-| DynaMath | 72.4 | **74.0** | 75.0 | **77.7** |
-| We-Math | 71.1 | **74.4** | 73.0 | **76.5** |
-| LogicVista | 66.7 | **69.4** | 67.3 | **73.4** |
-| HR-Bench 8K | 75.1 | **80.5** | 77.6 | **78.4** |
-| CharXiv (RQ) | 65.9 | **68.8** | 69.0 | **71.2** |
-
-<a name="training"></a>
-
 ## 🚀 Training
 
 The training scripts default to eight GPUs on one node. Run these commands
